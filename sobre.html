@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+
+<header class="cabecalho">
+    <nav class="menu">
+        <a class="menu-link" href="index.html">HOME</a>
+        <a class="menu-link" href="#">EVENTOS</a>
+        <a class="menu-link" href="#">CONTATO</a>
+
+        <div class="menu-dropdown">
+            <a class="menu-link menu-link--cursos" href="#">CURSOS</a>
+
+            <div class="menu-submenu">
+                <a class="menu-submenu-link" href="#">
+                    Análise e Desenvolvimento de Sistemas
+                </a>
+
+                <a class="menu-submenu-link" href="#">
+                    Engenharia de Produção
+                </a>
+            </div>
+        </div>
+
+        <a class="menu-link" href="entrar.html">ENTRAR</a>
+        <a class="menu-link menu-link--sobre" href="sobre.html">SOBRE</a>
+    </nav>
+</header>
+
+<section class="topo">
+    <img class="logo-if" src="Logo.jpg" alt="Logo IFSP">
+</section>
+
+<main class="conteudo-sobre">
+
+    <div id="root"></div>
+
+</main>
+
+<footer class="rodape">
+
+    <a class="rodape-rede"
+       href="https://www.facebook.com/ifsppirituba/?locale=pt_BR">
+
+        <img src="facebook.png" width="50" height="50">
+    </a>
+
+    <p>
+        IFSP - Câmpus Pirituba - Av. Mutinga, 951 -
+        Jardim Santo Elias - CEP: 05110-000 -
+        São Paulo/SP - Contato: (11) 2504-0100
+    </p>
+
+</footer>
+
+<script type="text/babel" src="sobre.js"></script>
+
+</body>
+</html>

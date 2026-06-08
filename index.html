@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Aula 7</title>
+</head>
+<body>
+
+    <header class="cabecalho">
+     <nav class="menu">
+        <a class="menu-link" href="#">HOME</a>
+        <a class="menu-link" href="#">EVENTOS</a>
+        <a class="menu-link" href="#">CONTATO</a>
+
+        <div class="menu-dropdown">
+            <a class="menu-link menu-link--cursos" href="#">CURSOS</a>
+            <div class="menu-submenu">
+                <a class="menu-submenu-link" href="#">Análise e Desenvolvimento de Sistemas</a>
+                <a class="menu-submenu-link" href="#">Engenharia de Produção</a>
+            </div>
+        </div>
+
+        <a class="menu-link" href="entrar.html">ENTRAR</a>
+        <a class="menu-link menu-link--sobre" href="sobre.html">SOBRE</a>
+     </nav>
+    </header>
+
+    <section class="topo">
+        <img class="logo-if" src="Logo.jpg" alt="">
+    </section>
+
+
+    <div class="container">
+        <div class="cards fade">
+            <div class="numbertext">1 / 4</div>
+            <img src="A.png" alt="">
+        </div>
+
+        <div class="cards fade">
+            <div class="numbertext">2 / 4</div>
+            <img src="B.jpg" alt="">
+        </div>
+
+        <div class="cards fade">
+            <div class="numbertext">3 / 4</div>
+            <img src="C.jpg" alt="">
+        </div>
+
+        <div class="cards fade">
+            <div class="numbertext">4 / 4</div>
+            <div class="video">
+                <p class="textoo">Conheça os desafios de Inovção</p>
+                <iframe width="700" height="400" src="https://www.youtube.com/embed/5g5LQe3m8Po?si=JfUAt8odHY9AWnn7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+        
+
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+    <br>
+
+    <div style="text-align:center">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+    </div>
+
+    <main class="principal"> 
+        <section class="principal-menu">
+           
+                <div class="secao">
+                    <img src="eleicoes.jpg" alt="">
+                    <p>Radar IFSP: informa-se sobre eleições do dia 13 de outubro</p>
+                    <p>Todos os alunos e servidores podem votar, acesse aqui a cabine de votação online do seu câmpus</p>
+                </div>
+                
+                  <div class="secao">
+                    <img src="snct.jpg" alt="">
+                    <p>IFSP: SNCT reúne atividades entre 19 e 24 de outubro</p>
+                    <p>Programação reunirá iniciativas para aproximar pesquisadores e atividades culturais</p>
+                </div>
+
+                  <div class="secao">
+                    <img src="residencia.png" alt="">
+                    <p>IFSP oferece bolsa aos voluntários de Residência Pedagógica</p>
+                    <p>Bolsa de R$ 400,00 será paga pelo período de três meses</p>
+                </div>
+
+                  <div class="secao">
+                    <img src="maratona.jpeg" alt="">
+                    <p>Inscrições abertas para III Maratona InterIF</p>
+                    <p>Maratona de programação do IFSP será realizada online, no dia 31 de outubro; inscrições até 26 de outubro</p>
+                </div>
+        </section>
+
+        
+    </section>
+    </main>
+
+  
+
+    <footer class="rodape">
+    <a class="rodape-rede" href="https://www.facebook.com/ifsppirituba/?locale=pt_BR">
+        <img src="facebook.png" alt="" width="50" height="50">
+    </a>
+    <p>IFSP - Câmpus Pirituba - Av. Mutinga, 951 - Jardim Santo Elias - CEP: 05110-000 - São Paulo/SP - Contato: (11) 2504-0100</p>
+    </footer>
+    
+
+    <script src="index.js"></script>
+</body>
+</html>
